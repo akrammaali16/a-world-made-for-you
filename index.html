@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#030203">
+  <title>A little world for you</title>
+  <script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="hero">
+    <div class="particles" id="particles" aria-hidden="true"></div>
+    <div class="code-layer" id="codeLayer" aria-hidden="true"></div>
+    <p class="eyebrow">A LITTLE SOMETHING, MADE FOR YOU</p>
+   <div class="flower-stage">
+  <div class="flower-glow"></div>
+  <canvas id="scene"></canvas>
+  <div class="loading" id="loading">THE FLOWER IS BLOOMING…</div>
+</div>
+    <section class="intro" id="intro">
+      <p class="small-line">SOME MEMORIES NEVER FADE</p>
+      <h1>Who needs flowers<br><em>when you can code them?</em></h1>
+      <p class="sub">A little universe, made just for you.</p>
+      <button id="enter">ENTER <span>↗</span></button>
+    </section>
+  </main>
+
+
+<section class="memories" id="memories">
+    <p class="eyebrow">OUR LITTLE UNIVERSE</p>
+    <h2>Little pieces of<br><em>our story.</em></h2>
+
+    <div class="memory-grid" id="memoryGrid"></div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">×</button>
+  <button class="lightbox-arrow" id="lightboxPrev">‹</button>
+
+  <div class="lightbox-content">
+    <img id="lightboxImage" src="" alt="Memory">
+    <p id="lightboxDate"></p>
+    <h3 id="lightboxTitle"></h3>
+  </div>
+
+  <button class="lightbox-arrow" id="lightboxNext">›</button>
+</div>
+
+
+<section class="letter-section" id="letter">
+  <p class="eyebrow">A FEW WORDS FOR YOU</p>
+  <h2>Before you go…<br><em>one little message.</em></h2>
+
+  <button class="letter-open" id="openLetter" type="button" aria-expanded="false" aria-controls="letterCard">
+    OPEN MY MESSAGE <span>♡</span>
+  </button>
+
+  <article class="letter-card" id="letterCard" aria-hidden="true">
+    <div class="letter-card-inner">
+      <p class="letter-kicker">JUST A LITTLE NOTE</p>
+      <h3>For you,</h3>
+      <p>
+        Je voulais simplement te laisser un petit souvenir à travers ce site.
+        Chaque photo et chaque petit détail représente un moment que j’ai apprécié
+        et que je garderai avec le sourire.
+      </p>
+      <p>
+        Merci pour ces moments, les rires et les beaux souvenirs.
+        J’espère que ce petit cadeau te fera sourire autant que j’ai souri
+        en le préparant.
+      </p>
+      <p>
+        Prends soin de toi et garde toujours cette belle énergie qui te rend unique.
+      </p>
+      <p class="letter-signature">Avec beaucoup de gentillesse. <span>♡</span></p>
+    </div>
+  </article>
+  <p class="letter-footer">A LITTLE MEMORY, MADE WITH CARE.</p>
+</section>
+
+  <script type="module" src="script.js"></script>
+  
+</body>
+</html>
