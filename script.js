@@ -371,11 +371,13 @@ const memoriesData = [
   ["A SPECIAL MOMENT", "Memory 7", "Notre petit endroit a nous."],
   ["A SPECIAL MOMENT", "Memory 8", "On ne se ressemble pas, tu trouves ? 😂."],
   ["A SPECIAL MOMENT", "Memory 9", "Notre deuxieme photo... et la derniere."],
-  ["A SPECIAL MOMENT", "Memory 10", "Another chapter of our story."],
+ ["A SPECIAL MOMENT", "Memory 10", "Another chapter of our story."],
   ["A SPECIAL MOMENT", "Memory 11", "A memory close to my heart."],
   ["A SPECIAL MOMENT", "Memory 12", "Seul loin de chez moi, mais tu es avec moi."],
-  ["A SPECIAL MOMENT", "Memory 13", "Loin de chez moi, mais jamais loin de toi ❤️."]
+  ["A SPECIAL MOMENT", "Memory 13", "Loin de chez moi, mais jamais loin de toi ❤️."],
+  ["A SPECIAL MOMENT", "La première fois que j’ai vu ta story", "C’était la première fois que je voyais une de tes stories, et je ne sais pas pourquoi, mais ça m’a fait tellement plaisir. Un petit moment qui m’a vraiment fait sourire. ❤️"]
 ];
+
 
 if (memoryGrid) {
 
